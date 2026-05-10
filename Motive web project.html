@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motive | Resmi Web Sitesi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            background-color: rgb(41, 41, 41);
+            color: #fff;
+            scroll-behavior: smooth;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 10%;
+            background: rgba(0, 0, 0, 0.8);
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+        }
+
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), 
+                        url('https://ifyazilim.nyc3.cdn.digitaloceanspaces.com/EtkIO/PublicDepo/EtkinlikAfis/2024/12/motive-242784.jpg') no-repeat center center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: #ff2d55; 
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: 0.3s;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #e0244a;
+            transform: scale(1.05);
+        }
+
+        /* Bölüm Stilleri */
+        .section {
+            padding: 100px 15%;
+            text-align: center;
+        }
+
+        .dark {
+            background-color: #121212;
+        }
+
+        .music-container {
+            margin-top: 40px;
+        }
+
+        footer {
+            padding: 40px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo" style="font-weight: bold; letter-spacing: 2px;">MOTIVE</div>
+        <ul>
+            <li><a href="#about">Hakkında</a></li>
+            <li><a href="#music">Müzik</a></li>
+            <li><a href="#contact">İletişim</a></li>
+            <li><a href="#albums">Albümler</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>MOTIVE</h1>
+            <p>Sokakların ve sahnelerin güçlü sesi.</p>
+            <a href="#music" class="btn">Diskrografiyi Keşfet</a>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <h2>Sanatçı Hakkında</h2>
+        <p>Modern Türkçe Rap dünyasının en etkili isimlerinden biri olan Motive, kendine has flow'u ve derin söz yazımıyla türün sınırlarını zorlamaya devam ediyor.</p>
+    </section>
+
+    <section id="music" class="section dark">
+        <h2>Popüler Parçalar</h2>
+        <p>pVg, 10MG, Takip, Şarkılar Sokaklara Ait gibi parçaları tüm zamanlar içerisinde ivme yakalamış en popüler parçalarından birkaçıdır.</p>
+        <div class="music-container">
+
+
+        </div>
+    </section>
+
+
+    <section id="albums" class="section">
+    <h2>Albümler</h2>
+    <p>Sanatçının Diskrografisinde bulunan bütün albümleri.</p>
+
+    <div class="album-grid">
+      
+      <div class="album-item">
+        <div class="image-wrapper">
+          <img src="https://cdn-images.dzcdn.net/images/cover/2a7d535967022d9e510238936e326eab/500x500-000000-80-0-0.jpg" alt="Albüm Kapak">
+        </div>
+        <div class="album-details">
+          <h3>Makaveli</h3>
+          <p class="description">11 Eylül 2020'de M.O.B. etiketiyle yayınlanan Makaveli albümü, sanatçının rap dünyasında geniş yankı uyandıran önemli bir projesidir. 2Pac'ın takma adından esinlenen ve 8 parçadan oluşan albüm, enerjik yapısıyla dikkat çeker.</p>
+          <span class="year">2020</span>
+        </div>
+      </div>
+
+      <div class="album-grid">
+      
+      <div class="album-item">
+        <div class="image-wrapper">
+          <img src="https://cdn-images.dzcdn.net/images/cover/936657c0e72bbaee78204a0effc24208/500x500-000000-80-0-0.jpg" alt="Albüm Kapak">
+        </div>
+        <div class="album-details">
+          <h3>Makaveli Deluxe</h3>
+          <p class="description">Motive'nin 11 Eylül 2020'de yayımlanan "Makaveli" albümünün genişletilmiş versiyonudur.</p>
+          <span class="year">2020</span>
+        </div>
+      </div>
+
+      <div class="album-item">
+        <div class="image-wrapper">
+          <img src="https://cdn-images.dzcdn.net/images/cover/85b53570c154f04c956bee4f779f7321/500x500-000000-80-0-0.jpg" alt="Albüm Kapak">
+        </div>
+        <div class="album-details">
+          <h3>22</h3>
+          <p class="description">22, Motive'nin M.O.B.Entertainment altından ayrılıp kurucu ortağı olduğu SAVANA WORLDWİDE ismi altında kaydedilmiş olan ve sanatçının 2. Stüdyo albümüdür.</p>
+          <span class="year">2022</span>
+        </div>
+      </div>
+
+      <div class="album-item">
+        <div class="image-wrapper">
+          <img src="https://cdn-images.dzcdn.net/images/cover/5931ae87a8905071cc8b973abc34b830/500x500-000000-80-0-0.jpg" alt="Albüm Kapak">
+        </div>
+        <div class="album-details">
+          <h3>ROMANTİK</h3>
+          <p class="description">Motive'nin kaleminden çıkan ROMANTİK albümü, sanatçının SAVANA WORLDWİDE ismi altında çıkardığı 2. albüm olup, çıktığı yılın en çok albümü olmuştur.</p>
+          <span class="year">2023</span>
+        </div>
+      </div>
+
+
+
+       <div class="album-item">
+        <div class="image-wrapper">
+          <img src="https://cdn-images.dzcdn.net/images/cover/c3d76f688e871b83a4e43789196d1ced/500x500-000000-80-0-0.jpg" alt="Albüm Kapak">
+        </div>
+        <div class="album-details">
+          <h3>taycanV1</h3>
+          <p class="description">Motive'nin 26 Nisan 2024'te yayımladığı 7 şarkılık stüdyo albümü taycan v1, sanatçının kariyerindeki 5. albümdür. Albüm toplam 17-18 dakikalık bir dinleme süresi sunar.</p>
+          <span class="year">2024</span>
+        </div>
+      </div>
+
+
+      <div class="album-item">
+        <div class="image-wrapper">
+          <img src="https://cdn-images.dzcdn.net/images/cover/b3053a6bdcd1fb791fa302fc29a80303/500x500-000000-80-0-0.jpg" alt="Albüm Kapak">
+        </div>
+        <div class="album-details">
+          <h3>taycan</h3>
+          <p class="description">Motive'nin 29 Kasım 2024'te yayınlanan "taycan" albümü, 20 şarkıdan oluşan kapsamlı bir projedir. Pango prodüktörlüğünde öne çıkan albümde Murda gibi isimlerle iş birlikleri yer alır. Albümün dinleme süresi 1 saat 6 dakika civarındadır.</p>
+          <span class="year">2024</span>
+        </div>
+      </div>
+
+
+
+      <div class="album-item">
+        <div class="image-wrapper">
+          <img src="https://cdn-images.dzcdn.net/images/cover/54d23f42a7d8aed9614f57a232f2d7bf/500x500-000000-80-0-0.jpg" alt="Albüm Kapak">
+        </div>
+        <div class="album-details">
+          <h3>Mortal Kombat</h3>
+          <p class="description">UZI ve Motive'nin merakla beklenen ortak albümü "Mortal Kombat", 23 Ocak 2026'da Sound of Street etiketiyle yayınlandı. 2021'den beri sızıntılar ve anlaşmazlıklar nedeniyle ertelenen proje, Spotify Global'de en hızlı çıkış yapan albümlerden biri oldu. Albüm, ikilinin sokak enerjisini ve teknik becerilerini birleştiren bir "duo" projesidir.</p>
+          <span class="year">2026</span>
+        </div>
+      </div>
+
+
+
+      
+
+      
+                    
+    
+
+    
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Motive Web Project. Tüm Hakları Saklıdır.</p>
+    </footer>
+
+</body>
+</html>
